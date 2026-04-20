@@ -1,0 +1,17 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"/Users/lilyxu/Documents/Unreal Projects/ConstructionSite/Content/StarterContent/Architecture/Wall_Door_400x400.uasset",
+				"/Users/lilyxu/Documents/Unreal Projects/ConstructionSite/Content/Maps/Construction.umap",
+				"/Users/lilyxu/Documents/Unreal Projects/ConstructionSite/Content/Maps/Level.umap",
+				"/Users/lilyxu/Documents/Unreal Projects/ConstructionSite/Content/Maps/construction_site_building_site_architecture.uasset",
+				"/Users/lilyxu/Documents/Unreal Projects/ConstructionSite/Content/Maps/20250116_001_RC_LOD0_u0_v0.uasset",
+				"/Users/lilyxu/Documents/Unreal Projects/ConstructionSite/Content/Maps/construction_site_building_site_architecture_texture_0.uasset"
+			]
+		}
+	]
+}
